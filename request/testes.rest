@@ -13,11 +13,12 @@ Content-Type: application/json
 ### Endpoint PUT /api/produtos/{id}
 PUT http://localhost:3000/api/produtos/1
 Content-Type: application/json
-    
+  
 {
       "nome": "Produto Atualizado",
       "preco": 60.0
 }    
 
-### Endpoint DELETE /api/produtos/{id} DELETE http://localhost:3000/api/produtos/1
-DELETE http://localhost:3000/api/produtos/1
+
+### Endpoint GET /api/produtos
+GET http://localhost:3000/api/produtos
